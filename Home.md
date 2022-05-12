@@ -2,14 +2,14 @@
 
 ## Team Members
  
-Christian Moiola 
+* **Christian Moiola** 
 Email: christian.moiola@studenti.unitn.it 
 Github: christianmoiola
 
-Samuele Angheben
+* **Samuele Angheben**
 Email: samuele.angheben@studenti.unitn.it
 Github: s-angheben
 
-Fabio Andreolli
+* **Fabio Andreolli**
 Email: fabio.andreolli@studenti.unitn.it
 Github: fabiof123
