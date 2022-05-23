@@ -38,7 +38,7 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 git feature branch workflow modificato: consiste nel creare un branch per ogni funzione e successivamente fare il merge quando questa funzione è completata. Il merge viene realizzato inizialmente in un branch apposito chiamato develop in modo da verificare il funzionamento corretto dell’applicazione e successivamente caricarlo sul branch principale.
 
 ### Product Backlog 
-(link Milestone 4)
+Link Milestone 4: https://docs.google.com/document/d/117rHJi6WNukrGlNnQdlvVJJkdbpuZWhq4lyrvibFNgc/edit?usp=sharing
 
 ### Definizione di "Done"
 
