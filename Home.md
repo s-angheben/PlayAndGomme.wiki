@@ -4,7 +4,7 @@
 
 ### Team Members:
  
-* **Christian Moiola** 
+* **Christian Moiola** (209931)
 Email: christian.moiola@studenti.unitn.it
 Github: christianmoiola
 
@@ -12,7 +12,7 @@ Github: christianmoiola
 Email: samuele.angheben@studenti.unitn.it
 Github: s-angheben
 
-* **Fabio Andreolli**
+* **Fabio Andreolli** (214919)
 Email: fabio.andreolli@studenti.unitn.it
 Github: fabiof123
 
@@ -20,7 +20,6 @@ Github: fabiof123
 L’obiettivo del progetto è quello di gestire in modo più efficiente tramite servizi digitali, un’officina adibita al ricambio e riparazione pneumatici, con un target user per la parte back-office identificato nella figura del gommista, nonché un’interfaccia dedicata al suo cliente.
 
 ### Link:
-* Github repository: https://github.com/s-angheben/PlayAndGomme.git
 * Apiary --> interna, pagina /api-doc
 
 ## Sezione Generale:
