@@ -32,7 +32,7 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 * index.js → File utilizzato per avviare l’applicazione contenente il collegamento al database MongoDB e il collegamento per accedere all’app principale
 * setupt.js → script per inizializzare il database rimuovendo tutto il contenuto e caricando alcuni appuntamenti e alcune gomme.
 
-NOTA: L'organizzazione della repository è stata totalmente cambiata in quanto la funzione visione calendario è stata realizzata con vue a differenza degli altri commit.
+NOTA: L'organizzazione della repository è stata cambiata in quanto la funzione visione calendario è stata realizzata con vue a differenza degli altri commit.
 
 ### Strategia di Branching
 
