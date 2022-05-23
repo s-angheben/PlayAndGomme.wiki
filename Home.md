@@ -33,6 +33,8 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 * index.js → File utilizzato per avviare l’applicazione contenente il collegamento al database MongoDB e il collegamento per accedere all’app principale
 * setupt.js → script per inizializzare il database rimuovendo tutto il contenuto e caricando alcuni appuntamenti e alcune gomme.
 
+NOTA: L'organizzazione della repository è stata totalmente cambiata in quanto la funzione visione calendario è stata realizzata con vue a differenza degli altri commit.
+
 ### Strategia di Branching
 
 git feature branch workflow modificato: consiste nel creare un branch per ogni funzione e successivamente fare il merge quando questa funzione è completata. Il merge viene realizzato inizialmente in un branch apposito chiamato develop in modo da verificare il funzionamento corretto dell’applicazione e successivamente caricarlo sul branch principale.
@@ -79,8 +81,7 @@ Durante lo sprint gli accorgimenti che abbiamo realizzato al product backlog son
 
 ### Sprint Retrospective
 
-Il lavoro è stato svolto assegnando principalmente una user story per componente del gruppo e questo è servito molto ad aumentare le conoscenze, le skills di ognuno in tutti gli ambiti del progetto e per avere una maggiore collaborazione tra i membri del team. Lo svantaggio di questo approccio però è quello di realizzare dei codici che successivamente non siano facilmente compatibili tra di loro.
-Il problema è stato però risolto comunicando nei daily scrum cosa è stato fatto, come è stato organizzato e come procedere (es: implementazione delle api all’interno del codice utilizzando swagger). 
+Il lavoro è stato svolto assegnando principalmente una user story per componente del gruppo e questo è servito molto ad aumentare le conoscenze, le skills di ognuno in tutti gli ambiti del progetto e per avere una maggiore collaborazione tra i membri del team. Lo svantaggio di questo approccio però è quello di realizzare dei codici che successivamente non siano facilmente compatibili tra di loro soprattutto per quanto riguarda la metodologia di realizzazione del frontend.
 Per quanto riguarda la strategia di branching adottata il gruppo ha deciso di inserire un branch aggiuntivo (develop) in modo da unire le varie feature realizzate in altri branch. In questo modo si può modificare e sistemare il programma presente all’interno di develop prima di inserirlo del branch principale (main) come versione definitiva.
 In questo primo sprint abbiamo notato inoltre alcuni punti che dovranno essere migliorati nel prossimo sprint come una maggiore concentrazione sul progetto stesso e una migliore pianificazione del lavoro in modo da essere più produttivi e non distrarsi sia durante il lavoro che nei meeting. E’ necessario inoltre realizzare più commit in modo da visionare il codice aggiornato e aiutare all'occorrenza un compagno in caso non riuscisse a procedere con il suo lavoro.
 
