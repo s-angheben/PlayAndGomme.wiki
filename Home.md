@@ -10,7 +10,7 @@ Github: christianmoiola
 
 * **Samuele Angheben** (209666) 
 Email: samuele.angheben@studenti.unitn.it
-Github: s-angheben
+Github: s-angheben, sam
 
 * **Fabio Andreolli** (214919)
 Email: fabio.andreolli@studenti.unitn.it
