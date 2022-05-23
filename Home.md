@@ -20,7 +20,7 @@ Github: fabiof123
 L’obiettivo del progetto è quello di gestire in modo più efficiente tramite servizi digitali, un’officina adibita al ricambio e riparazione pneumatici, con un target user per la parte back-office identificato nella figura del gommista, nonché un’interfaccia dedicata al suo cliente.
 
 ### Link:
-* Apiary --> interna, pagina /api-doc
+* Apiary --> interna, pagina /api-doc attraverso swagger
 
 ## Sezione Generale:
 
