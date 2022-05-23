@@ -38,6 +38,7 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 git feature branch workflow modificato: consiste nel creare un branch per ogni funzione e successivamente fare il merge quando questa funzione è completata. Il merge viene realizzato inizialmente in un branch apposito chiamato develop in modo da verificare il funzionamento corretto dell’applicazione e successivamente caricarlo sul branch principale.
 
 ### Product Backlog 
+
 Link Milestone 4: https://docs.google.com/document/d/117rHJi6WNukrGlNnQdlvVJJkdbpuZWhq4lyrvibFNgc/edit?usp=sharing
 
 ### Definizione di "Done"
@@ -58,12 +59,13 @@ Lo scopo di questo primo sprint è di prendere confidenza e imparare ad utilizza
 
 ### Sprint Planning
 
-* Sprint Backlog: (link allo sprint backlog)
+* Link Sprint Backlog: https://docs.google.com/spreadsheets/d/1BC4_iK9Ug08l2Y-y2V5YlpFNuV_zwR12k4ixBD2lPv8/edit?usp=sharing
 * Descrizione: Il meeting è stato realizzato all'inizio dell'iterazione e l'obiettivo principale è quello di preparare tutti gli strumenti necessari per poi iniziare il vero e proprio lavoro. Inizialmente si è discusso tutti insieme del Goal dello sprint in modo poi da organizzare lo sprint backlog nel migliore dei modi. Si è poi trovato la definizione di "done" descritta sopra e si è calcolato il numero di ore complessivo che il team metteva a disposizione per la realizzazione del progetto. Queste ore sono state utilizzate per stilare lo Sprint Backlog ovvero l'elenco di tutte le attività che il team prevede di portare a termine entro la conclusione dello Sprint. Le attività vengono divise poi in task e ne vengono stimate le ore necessarie per completarli.
 Alla conclusione di questo sprint l’incremento del valore del prodotto sara’ molto alto dato che sono state selezionate le user-story con importanza maggiore, le quali fissano le basi dell’applicazione.
 
 ### Test Cases
-(link al documento 'test cases')
+
+Link Test Case: https://docs.google.com/spreadsheets/d/1NIXjTD36g4NFoXnfIW5DAu_VsZP7px-VG9i2v9ArvKI/edit?usp=sharing
 
 ### Sprint Review
 
