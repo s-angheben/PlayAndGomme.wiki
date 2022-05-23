@@ -6,15 +6,15 @@
  
 * **Christian Moiola** 
 Email: christian.moiola@studenti.unitn.it
-     Github: christianmoiola
+Github: christianmoiola
 
 * **Samuele Angheben**
 Email: samuele.angheben@studenti.unitn.it
-     Github: s-angheben
+Github: s-angheben
 
 * **Fabio Andreolli**
 Email: fabio.andreolli@studenti.unitn.it
-     Github: fabiof123
+Github: fabiof123
 
 ### Project idea:
 L’obiettivo del progetto è quello di gestire in modo più efficiente tramite servizi digitali, un’officina adibita al ricambio e riparazione pneumatici, con un target user per la parte back-office identificato nella figura del gommista, nonché un’interfaccia dedicata al suo cliente.
