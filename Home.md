@@ -1,6 +1,8 @@
 # Play & Gomme
 
-## Team Members
+## Sezione Introduttiva
+
+### Team Members:
  
 * **Christian Moiola** 
 Email: christian.moiola@studenti.unitn.it 
@@ -14,16 +16,73 @@ Github: s-angheben
 Email: fabio.andreolli@studenti.unitn.it
 Github: fabiof123
 
-**Sprint Backlog:** https://docs.google.com/spreadsheets/d/1BC4_iK9Ug08l2Y-y2V5YlpFNuV_zwR12k4ixBD2lPv8/edit?usp=sharing
+### Project idea:
+L’obiettivo del progetto è quello di gestire in modo più efficiente tramite servizi digitali, un’officina adibita al ricambio e riparazione pneumatici, con un target user per la parte back-office identificato nella figura del gommista, nonché un’interfaccia dedicata al suo cliente.
 
-**Milestone 4:** https://docs.google.com/document/d/117rHJi6WNukrGlNnQdlvVJJkdbpuZWhq4lyrvibFNgc/edit?usp=sharing
+### Link:
+* Github repository
+* Apiary --> interna, pagina /api-doc
 
-**Strategia di branching:** git feature branch workflow
+## Sezione Generale:
 
-**Organizzazione repository:**
-* index.js -> avvio applicazione
-* app/ -> cartella che contiene codice backend e db
-  * app/app.js -> script principale
-  * app/model/ -> cartella contente gli schemi del db
+### Organizzazione Repository:
+
+* PlayAndGome/ → Cartella contenente tutti i file del progetto
+* app/ → Cartella contente i modelli del database (models/), l’applicazione principale (app.js) e tutti i file necessari per il suo funzionamento
+* static/ → Cartella contenente l’interfaccia grafica e tutti gli script necessari per il suo funzionamento
+* index.js → File utilizzato per avviare l’applicazione contenente il collegamento al database MongoDB e il collegamento per accedere all’app principale
+* setupt.js → script per inizializzare il database rimuovendo tutto il contenuto e caricando alcuni appuntamenti e alcune gomme.
+
+### Strategia di Branching
+
+git feature branch workflow modificato: consiste nel creare un branch per ogni funzione e successivamente fare il merge quando questa funzione è completata. Il merge viene realizzato inizialmente in un branch apposito chiamato develop in modo da verificare il funzionamento corretto dell’applicazione e successivamente caricarlo sul branch principale.
+
+### Product Backlog 
+(link Milestone 4)
+
+### Definizione di "Done"
+
+I criteri selezionati che devono essere soddisfatti per considerare una user stories “Done” sono:
+* il codice rispetta l'organizzazione delle cartelle precedentemente stabilita 
+* il codice non intacca il funzionamento delle user story già definite “Done”
+* il codice e' caricato nel repository remoto, in particolare e’ stato integrato nel branch “develop”.
+* il codice rappresenta una versione definitiva della funzionalità che implementa
+* il codice è stato revisionato ed approvato da tutto il team
+* le api sono documentate
+
+## Sezione Sprint #1
+
+### Goal 
+
+Lo scopo di questo primo sprint è di prendere confidenza e imparare ad utilizzare tutti i vari tool necessari per l’implementazione e l’inizializzazione del servizio web. In particolare questo sprint è adibito alla realizzazione di alcune user stories necessarie per la realizzazione della funzionalità principale ovvero la prenotazione e la gestione di un appuntamento.
+
+### Sprint Planning
+
+* Sprint Backlog: (link allo sprint backlog)
+* Descrizione: Il meeting è stato realizzato all'inizio dell'iterazione e l'obiettivo principale è quello di preparare tutti gli strumenti necessari per poi iniziare il vero e proprio lavoro. Inizialmente si è discusso tutti insieme del Goal dello sprint in modo poi da organizzare lo sprint backlog nel migliore dei modi. Si è poi trovato la definizione di "done" descritta sopra e si è calcolato il numero di ore complessivo che il team metteva a disposizione per la realizzazione del progetto. Queste ore sono state utilizzate per stilare lo Sprint Backlog ovvero l'elenco di tutte le attività che il team prevede di portare a termine entro la conclusione dello Sprint. Le attività vengono divise poi in task e ne vengono stimate le ore necessarie per completarli.
+Alla conclusione di questo sprint l’incremento del valore del prodotto sara’ molto alto dato che sono state selezionate le user-story con importanza maggiore, le quali fissano le basi dell’applicazione.
+
+### Test Cases
+(link al documento 'test cases')
+
+### Sprint Review
+
+Il meeting ha lo scopo di osservare il risultato dello Sprint e determinare eventuali aggiustamenti futuri. In questo meeting è emerso che la quantità di ore assegnato inizialmente ad ogni task e quindi di ogni user story era inferiore rispetto alla realtà in quanto i tool e i linguaggi utilizzati erano poco conosciuti inizialmente. Si è quindi utilizzato del tempo per capire e studiare in modo approfondito questi linguaggi. Abbiamo inoltre visionato il lavoro svolto attraverso la visione di una demo finale del progetto e l'abbiamo confrontata con lo sprint backlog in modo da evidenziare eventuali criticità da sistemare nel prossimo sprint.
+
+### Product Backlog Refinement
+
+Durante lo sprint gli accorgimenti che abbiamo realizzato al product backlog sono: 
+* spostare la quarta user-story per importanza (prenota appuntamento utente) fuori da questo primo sprint in quanto le user story realizzate hanno richiesto più tempo rispetto a quello previsto inizialmente.
+* modificare le stime delle ore di lavoro richieste per alcuni task in quanto non avendo esperienza in questo ambito, erano state assegnate con troppa positivita’ 
+
+### Sprint Retrospective
+
+Il lavoro è stato svolto assegnando principalmente una user story per componente del gruppo e questo è servito molto ad aumentare le conoscenze, le skills di ognuno in tutti gli ambiti del progetto e per avere una maggiore collaborazione tra i membri del team. Lo svantaggio di questo approccio però è quello di realizzare dei codici che successivamente non siano facilmente compatibili tra di loro.
+Il problema è stato però risolto comunicando nei daily scrum cosa è stato fatto, come è stato organizzato e come procedere (es: implementazione delle api all’interno del codice utilizzando swagger). 
+Per quanto riguarda la strategia di branching adottata il gruppo ha deciso di inserire un branch aggiuntivo (develop) in modo da unire le varie feature realizzate in altri branch. In questo modo si può modificare e sistemare il programma presente all’interno di develop prima di inserirlo del branch principale (main) come versione definitiva.
+In questo primo sprint abbiamo notato inoltre alcuni punti che dovranno essere migliorati nel prossimo sprint come una maggiore concentrazione sul progetto stesso e una migliore pianificazione del lavoro in modo da essere più produttivi e non distrarsi sia durante il lavoro che nei meeting. E’ necessario inoltre realizzare più commit in modo da visionare il codice aggiornato e aiutare all'occorrenza un compagno in caso non riuscisse a procedere con il suo lavoro.
+
+
+
 
 
