@@ -21,6 +21,8 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 
 ### Vue FrontEnd: https://github.com/s-angheben/PlayAndGommeVue
 
+### heroku: https://playandgomme.herokuapp.com/
+
 ### Link:
 * Apiary --> interna, pagina /api-doc attraverso swagger
 * Google Calendar Gommista --> https://calendar.google.com/calendar/u/1?cid=NDByZDU4M2wxdWhmODFydHIyMjMzc2FrdXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
