@@ -29,20 +29,22 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 ### Organizzazione Repository:
 
 * PlayAndGome/ → Cartella contenente tutti i file del progetto
-* app/ → Cartella contente i modelli del database (models/), l’applicazione principale (app.js) e tutti i file necessari per il suo funzionamento
+* .jest/ → Cartella contenente il file per la configurazione di jest 
+* app/ → Cartella contente i modelli del database (models/), l’applicazione principale (app.js), tutti i file necessari per il suo funzionamento e i file .test.js
+* dist/ →
 * static/ → Cartella contenente l’interfaccia grafica e tutti gli script necessari per il suo funzionamento
 * index.js → File utilizzato per avviare l’applicazione contenente il collegamento al database MongoDB e il collegamento per accedere all’app principale
-* setupt.js → script per inizializzare il database rimuovendo tutto il contenuto e caricando alcuni appuntamenti e alcune gomme.
+* setupt.js → script per inizializzare il database rimuovendo tutto il contenuto e caricando alcuni appuntamenti, alcune gomme e alcuni utenti.
 
-NOTA: L'organizzazione della repository è stata cambiata in quanto la funzione visione calendario è stata realizzata con vue a differenza degli altri commit.
 
 ### Strategia di Branching
 
-git feature branch workflow modificato: consiste nel creare un branch per ogni funzione e successivamente fare il merge quando questa funzione è completata. Il merge viene realizzato inizialmente in un branch apposito chiamato develop in modo da verificare il funzionamento corretto dell’applicazione e successivamente caricarlo sul branch principale.
+git feature branch workflow modificato: consiste nel creare un branch per ogni funzione e successivamente fare il merge quando questa funzione è completata. Il merge viene realizzato inizialmente in un branch apposito chiamato baseSprint2 in modo da verificare il funzionamento corretto dell’applicazione e successivamente caricarlo sul branch principale.
 
 ### Product Backlog 
 
-Link Milestone 4: https://docs.google.com/document/d/117rHJi6WNukrGlNnQdlvVJJkdbpuZWhq4lyrvibFNgc/edit?usp=sharing
+* Link Milestone 4: https://docs.google.com/document/d/117rHJi6WNukrGlNnQdlvVJJkdbpuZWhq4lyrvibFNgc/edit?usp=sharing
+* Product Backlog aggiornato: https://docs.google.com/spreadsheets/d/1BC4_iK9Ug08l2Y-y2V5YlpFNuV_zwR12k4ixBD2lPv8/edit?usp=sharing
 
 ### Definizione di "Done"
 
@@ -54,7 +56,9 @@ I criteri selezionati che devono essere soddisfatti per considerare una user sto
 * il codice è stato revisionato ed approvato da tutto il team
 * le api sono documentate
 
+
 ## Sezione Sprint #1
+
 
 ### Goal 
 
@@ -88,5 +92,46 @@ In questo primo sprint abbiamo notato inoltre alcuni punti che dovranno essere c
 
 # NOTE
 Per testare il progetto è necessario utilizzare il branch develop in quanto non è ancora pronto per essere caricato nel main vista la necessità di riorganizzare il repository.
+
+
+## Sezione Sprint #2
+
+
+### Goal
+
+ ____
+
+### Sprint Planning
+
+* Link Sprint Backlog: https://docs.google.com/spreadsheets/d/1BC4_iK9Ug08l2Y-y2V5YlpFNuV_zwR12k4ixBD2lPv8/edit?usp=sharing
+* Descrizione: ____
+
+### Test Cases
+
+Link Test Case: https://docs.google.com/spreadsheets/d/1NIXjTD36g4NFoXnfIW5DAu_VsZP7px-VG9i2v9ArvKI/edit?usp=sharing
+
+### Sprint Review
+
+____
+
+### Product Backlog Refinement
+
+____
+
+### Sprint Retrospective
+
+____
+
+
+## Sezione finale
+
+
+### Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+
+____
+
+### Conclusioni
+
+____
 
 
