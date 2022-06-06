@@ -30,8 +30,8 @@ L’obiettivo del progetto è quello di gestire in modo più efficiente tramite 
 
 * PlayAndGome/ → Cartella contenente tutti i file del progetto
 * .jest/ → Cartella contenente il file per la configurazione di jest 
-* app/ → Cartella contente i modelli del database (models/), l’applicazione principale (app.js), tutti i file necessari per il suo funzionamento e i file .test.js
-* dist/ →
+* app/ → Cartella contenente i modelli del database (models/), l’applicazione principale (app.js), tutti i file necessari per il suo funzionamento e i file .test.js
+* dist/ → Cartella contenente i file build di Vue
 * static/ → Cartella contenente l’interfaccia grafica e tutti gli script necessari per il suo funzionamento
 * index.js → File utilizzato per avviare l’applicazione contenente il collegamento al database MongoDB e il collegamento per accedere all’app principale
 * setupt.js → script per inizializzare il database rimuovendo tutto il contenuto e caricando alcuni appuntamenti, alcune gomme e alcuni utenti.
