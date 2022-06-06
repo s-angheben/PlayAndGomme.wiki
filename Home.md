@@ -90,7 +90,7 @@ Il lavoro è stato svolto assegnando principalmente una user story per component
 Per quanto riguarda la strategia di branching adottata il gruppo ha deciso di inserire un branch aggiuntivo (develop) in modo da unire le varie feature realizzate in altri branch. In questo modo si può modificare e sistemare il programma presente all’interno di develop prima di inserirlo del branch principale (main) come versione definitiva.
 In questo primo sprint abbiamo notato inoltre alcuni punti che dovranno essere cambiati nel prossimo sprint per il normale funzionamento del gruppo come una maggiore concentrazione sul progetto stesso e una migliore pianificazione del lavoro in modo da essere più produttivi e non distrarsi sia durante il lavoro che nei meeting. E’ necessario inoltre realizzare più commit in modo da visionare il codice aggiornato e aiutare all'occorrenza un compagno in caso non riuscisse a procedere con il suo lavoro.
 
-# NOTE
+### NOTE
 Per testare il progetto è necessario utilizzare il branch develop in quanto non è ancora pronto per essere caricato nel main vista la necessità di riorganizzare il repository.
 
 
