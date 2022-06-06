@@ -19,14 +19,11 @@ Github: fabiof123
 ### Project idea:
 L’obiettivo del progetto è quello di gestire in modo più efficiente tramite servizi digitali, un’officina adibita al ricambio e riparazione pneumatici, con un target user per la parte back-office identificato nella figura del gommista, nonché un’interfaccia dedicata al suo cliente.
 
-### Vue FrontEnd: https://github.com/s-angheben/PlayAndGommeVue
-
-### heroku: https://playandgomme.herokuapp.com/
-
 ### Link:
 * Apiary --> interna, pagina /api-doc attraverso swagger
 * Google Calendar Gommista --> https://calendar.google.com/calendar/u/1?cid=NDByZDU4M2wxdWhmODFydHIyMjMzc2FrdXNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
-
+* Vue FrontEnd Github --> https://github.com/s-angheben/PlayAndGommeVue
+* Heroku: https://playandgomme.herokuapp.com/
 ## Sezione Generale:
 
 ### Organizzazione Repository:
