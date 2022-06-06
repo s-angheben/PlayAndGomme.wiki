@@ -99,7 +99,7 @@ Per testare il progetto è necessario utilizzare il branch develop in quanto non
 
 ### Goal
 
- ____
+L'obiettivo di questo secondo sprint è quello di completare la funzionalità principale ovvero la prenotazione di un appuntamento e di sviluppare ulteriori funzioni importanti dell'applicazione web. Un altro obiettivo molto importante è quello di gestire in modo più efficiente la comunicazione all'interno del gruppo, favorendo la collaborazione e aumentando la produttività.
 
 ### Sprint Planning
 
