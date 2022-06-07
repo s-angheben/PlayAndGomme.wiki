@@ -123,7 +123,7 @@ In questo secondo sprint a differenza del primo sono stati modificati molti aspe
 
 ### Sprint Retrospective
 
-Il lavoro a differenza del primo sprint è stato svolto in modo più organizzato favorendo la produttività e migliorando di molto la velocity. 
+Il lavoro a differenza del primo sprint è stato svolto in modo più organizzato favorendo la produttività e migliorando di molto la velocity. Sono stati realizzati in generale    
 
 
 ## Sezione finale
