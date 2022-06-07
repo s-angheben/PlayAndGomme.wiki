@@ -131,8 +131,14 @@ ____
 
 
 ### CI/CD
-### stack tecnologico utilizzato
+Abbiamo provato sia travis che le github actions. Infine per vari motivi si e' deciso di utilizzare le github actions.
+Inizialmente e' stata configurata la continuous integration nel branch main, dopodiche' e' stata aggiunta anche al branch principale (pre-main) dello sprint 2 (baseSprint2) per verificare i risultati dei test.
+Sucessivamente e' stata aggiunto il continuous deployment dell'applicazione, dopo aver effettuato i test il codice viene caricato su heroku. 
 
+### stack tecnologico utilizzato
+Back-End: nodejs
+Front-End basic: html, css, javascript
+Front-End Vue: Vue
 ____
 
 ### Conclusioni
