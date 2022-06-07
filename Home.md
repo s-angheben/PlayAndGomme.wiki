@@ -126,7 +126,12 @@ ____
 ## Sezione finale
 
 
-### Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+### Diagramma infrastrutturale del deploy finale
+
+
+
+### CI/CD
+### stack tecnologico utilizzato
 
 ____
 
