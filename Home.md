@@ -142,10 +142,8 @@ Sucessivamente e' stata aggiunto il continuous deployment dell'applicazione, dop
 Back-End: nodejs \
 Front-End basic: html, css, javascript \
 Front-End Vue: Vue 
-____
 
 ### Conclusioni
 
-____
-
+Concludendo possiamo dire che questa fase degli Sprint è andata bene con molti problemi iniziali dovuti alla poca esperienza e la poca conoscenza in questo ambito e successivamente colmati con il secondo Sprint che ha aumentato quasi esponenzialmente la velocity del gruppo grazie anche all'organizzazione che ci siamo imposti e anche alle conoscenze che abbiamo acquisito nello Sprint precedente. Ci sono stati alcuni problemi con le dedline e con la comunicazione tra alcuni membri del gruppo che hanno rallentato un po' il lavoro soprattutto nella vicinanza delle consegne.
 
