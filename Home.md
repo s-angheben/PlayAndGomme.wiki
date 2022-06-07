@@ -124,7 +124,8 @@ In questo secondo sprint a differenza del primo sono stati modificati molti aspe
 ### Sprint Retrospective
 
 Il lavoro a differenza del primo sprint è stato svolto in modo più organizzato favorendo la produttività e migliorando di molto la velocity. Sono stati realizzati in generale molti commit rispetto al primo sprint in modo da visionare il lavoro costantemente e mettersi d'accordo in caso di incongruenze. 
-Da migliorare sicuramente è la comunicazione tra alcuni membri del gruppo in quanto, sia per la mancanza di commit che per il dialogo, è molto difficoltoso conoscere il modo in cui le attività vengono svolte e quindi la compatibilità e la coesione del codice con gli altri membri del gruppo.   
+Per quanto riguarda la metodologia agile ci siamo trovati molto bene, forse inizialmente un po' difficoltosa nel capirla ma molto comoda per la divisione del lavoro e del progetto stesso. Per il prossimo Sprint ci auguriamo di migliorare ulteriormente la web app sistemando alcuni piccoli problemi e realizzando altre funzionalità fornite dal Product Owner in modo da rendere il servizio ancora più completo.
+
 
 ## Sezione finale
 
