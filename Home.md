@@ -136,9 +136,9 @@ Inizialmente e' stata configurata la continuous integration nel branch main, dop
 Sucessivamente e' stata aggiunto il continuous deployment dell'applicazione, dopo aver effettuato i test il codice viene caricato su heroku. 
 
 ### stack tecnologico utilizzato
-Back-End: nodejs
-Front-End basic: html, css, javascript
-Front-End Vue: Vue
+Back-End: nodejs \
+Front-End basic: html, css, javascript \
+Front-End Vue: Vue 
 ____
 
 ### Conclusioni
