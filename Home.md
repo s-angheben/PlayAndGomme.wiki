@@ -104,7 +104,7 @@ L'obiettivo di questo secondo sprint è quello di completare la funzionalità pr
 ### Sprint Planning
 
 * Link Sprint Backlog: https://docs.google.com/spreadsheets/d/1BC4_iK9Ug08l2Y-y2V5YlpFNuV_zwR12k4ixBD2lPv8/edit?usp=sharing
-* Descrizione: ____
+* Descrizione: Il meeting è stato realizzato all'inizio del secondo sprint e si sono preparati i vari strumenti necessari all'inizio del lavoro. In particolare si è calcolato la velocity del primo sprint e si è stimata la velocity del secondo sprint moltiplicando la prima per 2 in quanto nel secondo sprint abbiamo utilizzato molto tempo per studiare i nuovi tool e linguaggi (Velocity stimata inizialmente 130 contando la Team Capacity). Queste ore sono state utilizzate per stilare lo Sprint Backlog inserendo attività dal Product Backlog fino a completamento della Team Capacity e dividendo ogni attività in task.
 
 ### Test Cases
 
@@ -112,15 +112,18 @@ Link Test Case: https://docs.google.com/spreadsheets/d/1NIXjTD36g4NFoXnfIW5DAu_V
 
 ### Sprint Review
 
-____
+In questo sprint è emersa la numerosa quantità di attività realizzate, molto al di sopra della velocity del primo sprint. Questo è dovuto al fatto che le tecnologie erano molto più conosciute e l'affinità all'interno del gruppo è migliorata. Abbiamo visionato inoltre una demo funzionante del lavoro svolto e abbiamo controllato che questa rispecchiasse quello descritto dai vari documenti (Product Backlog e Testing).
 
 ### Product Backlog Refinement
 
-____
+In questo secondo sprint a differenza del primo sono stati modificati molti aspetti del Backlog:
+* Sono state realizzate altre 6 User Story in quanto erano necessarie per alcune attività del backlog
+* Sono state cambiate alcune Importance in quanto era necessario realizzare alcune attività prima di altre perché erano collegate tra di loro 
+* Sono state unite alcune attività perché ci si è accorto che, come le si sono implementate, venivano comprese una nell'altra 
 
 ### Sprint Retrospective
 
-____
+Il lavoro a differenza del primo sprint è stato svolto in modo più organizzato favorendo la produttività e migliorando di molto la velocity. 
 
 
 ## Sezione finale
