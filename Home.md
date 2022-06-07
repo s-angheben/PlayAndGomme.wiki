@@ -123,8 +123,8 @@ In questo secondo sprint a differenza del primo sono stati modificati molti aspe
 
 ### Sprint Retrospective
 
-Il lavoro a differenza del primo sprint è stato svolto in modo più organizzato favorendo la produttività e migliorando di molto la velocity. Sono stati realizzati in generale    
-
+Il lavoro a differenza del primo sprint è stato svolto in modo più organizzato favorendo la produttività e migliorando di molto la velocity. Sono stati realizzati in generale molti commit rispetto al primo sprint in modo da visionare il lavoro costantemente e mettersi d'accordo in caso di incongruenze. 
+Da migliorare sicuramente è la comunicazione tra alcuni membri del gruppo in quanto, sia per la mancanza di commit che per il dialogo, è molto difficoltoso conoscere il modo in cui le attività vengono svolte e quindi la compatibilità e la coesione del codice con gli altri membri del gruppo.   
 
 ## Sezione finale
 
