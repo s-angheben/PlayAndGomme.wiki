@@ -127,7 +127,7 @@ ____
 
 
 ### Diagramma infrastrutturale del deploy finale
-
+![infrastruttura](https://github.com/s-angheben/PlayAndGomme/blob/main/wiki_images/infrastruttura.png)
 
 
 ### CI/CD
